@@ -1,0 +1,33 @@
+{
+  "descriptionHash": "BC907E73DFE639D288B4DA1BFA9C1C66E1BCF430004482928A486D974ABED3E25D9D3F49399E415A0119F5775CCB3901FC70F0A2458029E5ABA9606525BD7AF2",
+  "descriptionLocation": "https://salesorder.visma.net/swagger/v3/swagger.json",
+  "lockFileVersion": "1.0.0",
+  "kiotaVersion": "1.28.0",
+  "clientClassName": "VismaNETSalesOrderClient",
+  "typeAccessModifier": "Public",
+  "clientNamespaceName": "Qwips.ClientSdk.VismaNETSalesOrder",
+  "language": "CSharp",
+  "usesBackingStore": false,
+  "excludeBackwardCompatible": false,
+  "includeAdditionalData": true,
+  "disableSSLValidation": false,
+  "serializers": [
+    "Microsoft.Kiota.Serialization.Json.JsonSerializationWriterFactory",
+    "Microsoft.Kiota.Serialization.Text.TextSerializationWriterFactory",
+    "Microsoft.Kiota.Serialization.Form.FormSerializationWriterFactory",
+    "Microsoft.Kiota.Serialization.Multipart.MultipartSerializationWriterFactory"
+  ],
+  "deserializers": [
+    "Microsoft.Kiota.Serialization.Json.JsonParseNodeFactory",
+    "Microsoft.Kiota.Serialization.Text.TextParseNodeFactory",
+    "Microsoft.Kiota.Serialization.Form.FormParseNodeFactory"
+  ],
+  "structuredMimeTypes": [
+    "application/json"
+  ],
+  "includePatterns": [],
+  "excludePatterns": [],
+  "disabledValidationRules": [
+    "all"
+  ]
+}
